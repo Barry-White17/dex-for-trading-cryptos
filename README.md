@@ -1,5 +1,7 @@
 # Sample Hardhat Project: Dex for Trading Cryptos
 
+A full-stack build for trading cryptos
+
 # Link to vercel deployed frontend
 https://dex-for-trading-cryptos.vercel.app
 
